@@ -52,8 +52,14 @@ node p0-hydraulics/bin/p0.mjs validate-data                    # curve-library i
 
 node p1-thermal-chain/bin/p1.mjs solve --in <case.json>
 node p2-transient/bin/p2.mjs solve    --in <case.json>
-node p3-electrical/bin/p3.mjs solve   --in <case.json>
+node p3-electrical/bin/p3.mjs solve    --in <case.json>
 ```
+
+**Language note.** Solver messages (warnings, input-validation errors), the generated
+calculation notes and the design documents under `docs/` are written in Chinese. That text is
+what the golden vectors and the contract snapshots of downstream consumers assert on, so it is
+kept verbatim and translated at the render layer by the sites that use the kernel. Code
+identifiers, CLI flags, JSON field names and this README are English.
 
 ## Verification methodology
 
