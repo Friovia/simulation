@@ -6,6 +6,9 @@
 帶溯源的器件曲線庫 + 金向量驗證迴路**。純 TypeScript、求解部分零執行期依賴，
 求解器一律 `input JSON → output JSON`。
 
+液壓與熱鏈求解器同時驅動 [Liquid Cooling Guide](https://liquidcoolingguide.com/) 上的
+[機櫃配置器](https://liquidcoolingguide.com/playground/configurator/)，站上每個互動頁面都以同一組金向量把關。
+
 ## 模擬邊界
 
 模擬到**機櫃入口（UQD 耦合面）的流量與溫度**。UQD 之後（伺服器內部管路、

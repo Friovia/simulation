@@ -7,6 +7,9 @@ A physics simulation kernel for 20–50 kW ORv3-style direct liquid-cooled racks
 + a golden-vector verification loop**. Pure TypeScript, zero runtime dependencies
 in the solvers — every solver is `input JSON → output JSON`.
 
+The hydraulic and thermal-chain solvers also run the [rack configurator](https://liquidcoolingguide.com/playground/configurator/)
+on the [Liquid Cooling Guide](https://liquidcoolingguide.com/), where the same golden vectors gate every interactive page.
+
 ## Simulation boundary
 
 The kernel simulates **flow and temperature up to the rack inlet (the UQD
